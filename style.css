@@ -449,3 +449,114 @@ footer {
     }
 
 }
+
+
+/* =================================
+   12. Projects - Professional Design
+================================= */
+
+.projects-intro {
+    color: var(--muted);
+    font-size: 16px;
+    margin-top: -10px;
+    margin-bottom: 30px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 340px;
+    padding: 28px;
+    background: linear-gradient(
+        145deg,
+        #121d36,
+        #0e172b
+    );
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 17px;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(118, 84, 255, 0.65);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.project-category {
+    color: #8baeff;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    color: #f5f7ff;
+    font-size: 19px;
+    margin-bottom: 14px;
+}
+
+.project-card p {
+    color: #aab4cc;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    margin-bottom: 22px;
+}
+
+.project-tags span {
+    color: #b8c9ed;
+    background: rgba(67,139,255,0.1);
+    border: 1px solid rgba(67,139,255,0.16);
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 11px;
+}
+
+.project-card a {
+    color: #8baeff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.project-card a:hover {
+    color: #c19aff;
+}
+
+/* Projects on smaller screens */
+
+@media (max-width: 900px) {
+
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        min-height: 300px;
+    }
+
+}
