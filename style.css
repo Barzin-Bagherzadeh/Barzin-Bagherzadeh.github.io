@@ -1049,3 +1049,14 @@ footer {
         font-size: 10px;
     }
 }
+
+.hero h1 {
+    font-size: 32px;
+}
+
+.hero h1 .hero-name {
+    font-size: 32px;
+    font-weight: 700;
+    display: inline;
+    white-space: nowrap;
+}
