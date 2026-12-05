@@ -380,13 +380,68 @@ section h2::before {
 ========================================= */
 
 #research {
+    padding: 40px;
     background: var(--surface);
     border: 1px solid rgba(255, 255, 255, 0.07);
     border-radius: 18px;
 }
 
-#research p {
+.research-intro {
     color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 850px;
+    margin-top: -8px;
+    margin-bottom: 30px;
+}
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.research-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 220px;
+    padding: 26px;
+    background: linear-gradient(
+        145deg,
+        #121d36,
+        #0e172b
+    );
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.research-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(118, 84, 255, 0.6);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.research-icon {
+    color: #8baeff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.research-card h3 {
+    color: var(--text);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.research-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
 }
 
 /* =========================================
@@ -403,6 +458,13 @@ section h2::before {
 
 #contact p {
     color: var(--muted);
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.9;
+}
+
+#contact .hero-buttons {
+    justify-content: center;
 }
 
 /* =========================================
@@ -514,6 +576,24 @@ footer {
         grid-template-columns: 1fr;
         gap: 12px;
         margin-top: 25px;
+    }
+
+    #research {
+        padding: 25px;
+    }
+
+    .research-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .research-card {
+        min-height: auto;
+        padding: 22px;
+    }
+
+    #contact .hero-buttons {
+        justify-content: center;
     }
 }
 
