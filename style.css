@@ -72,7 +72,7 @@ nav a:hover {
 
 .hero {
     min-height: 650px;
-    padding: 110px 8%;
+    padding: 90px 8%;
     display: flex;
     align-items: center;
     position: relative;
@@ -92,10 +92,25 @@ nav a:hover {
         #080d1b;
 }
 
-.hero-content {
-    max-width: 1100px;
-    margin: 0 auto;
+/* Hero Layout */
+
+.hero-layout {
     width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+}
+
+/* Hero Text */
+
+.hero-content {
+    flex: 1;
+    min-width: 0;
+    max-width: 680px;
     position: relative;
     z-index: 2;
 }
@@ -147,6 +162,29 @@ nav a:hover {
     max-width: 650px;
     margin-bottom: 35px;
 }
+
+/* Hero Image */
+
+.hero-image {
+    flex: 0 0 38%;
+    max-width: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Hero Buttons */
 
 .hero-buttons {
     display: flex;
@@ -490,6 +528,27 @@ footer {
         margin-left: 25px;
         margin-right: 25px;
     }
+
+    .hero {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .hero-layout {
+        gap: 30px;
+    }
+
+    .hero-image {
+        flex-basis: 36%;
+    }
+
+    .hero h1 {
+        font-size: clamp(24px, 3.5vw, 38px);
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
 }
 
 /* =========================================
@@ -515,9 +574,22 @@ footer {
         font-size: 17px;
     }
 
+    /* Hero Layout */
+
     .hero {
-        min-height: 550px;
-        padding: 80px 6%;
+        min-height: auto;
+        padding: 75px 6% 55px;
+    }
+
+    .hero-layout {
+        flex-direction: column;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 600px;
     }
 
     .hero-label {
@@ -532,14 +604,34 @@ footer {
 
     .hero h2 {
         font-size: 21px;
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .hero p {
         font-size: 15px;
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .hero-buttons {
+        justify-content: center;
         gap: 12px;
+    }
+
+    /* Hero Image */
+
+    .hero-image {
+        flex: none;
+        width: 100%;
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-height: 400px;
+        object-fit: contain;
     }
 
     .btn {
@@ -609,5 +701,9 @@ footer {
 
     .hero-label {
         letter-spacing: 1.5px;
+    }
+
+    .hero-image {
+        max-width: 290px;
     }
 }
