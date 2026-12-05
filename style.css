@@ -62,17 +62,6 @@ a:focus-visible {
     top: 12px;
 }
 
-/* Placeholders you still need to fill in.
-   Remove the "todo" class (and the brackets) once you add real content. */
-
-.todo {
-    color: #ffd966;
-    background: rgba(255, 200, 0, 0.12);
-    outline: 1px dashed rgba(255, 200, 0, 0.7);
-    border-radius: 4px;
-    padding: 0 6px;
-}
-
 /* =========================================
    2. Navigation Bar
 ========================================= */
@@ -531,7 +520,7 @@ section h2::before {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 22px;
 }
 
@@ -567,13 +556,6 @@ section h2::before {
     border-radius: 20px;
     padding: 6px 13px;
     font-size: 14px;
-}
-
-/* A placeholder chip keeps its own look */
-
-.skill-list li.todo {
-    border-radius: 20px;
-    padding: 6px 13px;
 }
 
 /* =========================================
@@ -631,7 +613,7 @@ section h2::before {
     margin-bottom: 16px;
 }
 
-/* Goal / Methods / Result */
+/* Goal / Methods */
 
 .project-facts {
     display: grid;
@@ -652,11 +634,6 @@ section h2::before {
     color: #aab4cc;
     font-size: 15px;
     line-height: 1.7;
-}
-
-.project-facts dd.todo {
-    display: inline-block;
-    padding: 2px 8px;
 }
 
 .project-tags {
@@ -686,6 +663,76 @@ section h2::before {
 
 .project-card a:hover {
     color: #c19aff;
+}
+
+/* =========================================
+   Certifications Section
+========================================= */
+
+#certifications {
+    background: transparent;
+}
+
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 22px;
+}
+
+.cert-card {
+    padding: 26px;
+    background: linear-gradient(
+        145deg,
+        #121d36,
+        #0e172b
+    );
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.cert-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(118, 84, 255, 0.6);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.cert-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.cert-label {
+    color: #8baeff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.cert-year {
+    color: #b8c9ed;
+    background: rgba(67, 139, 255, 0.1);
+    border: 1px solid rgba(67, 139, 255, 0.16);
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 13px;
+}
+
+.cert-card h3 {
+    color: var(--text);
+    font-size: 18px;
+    line-height: 1.45;
+    margin-bottom: 8px;
+}
+
+.cert-card p {
+    color: var(--muted);
+    font-size: 15px;
 }
 
 /* =========================================
@@ -865,12 +912,12 @@ footer {
     nav {
         flex-wrap: wrap;
         justify-content: center;
-        padding: 15px;
-        gap: 12px 18px;
+        padding: 15px 10px;
+        gap: 10px 14px;
     }
 
     nav a {
-        font-size: 13px;
+        font-size: 12px;
     }
 
     nav a:first-child {
@@ -1042,6 +1089,7 @@ footer {
 
     .project-card,
     .research-card,
+    .cert-card,
     .about-details div,
     .btn {
         transition: none;
