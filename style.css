@@ -424,14 +424,6 @@ section h2::before {
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
 }
 
-.research-icon {
-    color: #8baeff;
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 18px;
-}
-
 .research-card h3 {
     color: var(--text);
     font-size: 18px;
