@@ -142,7 +142,9 @@ nav a:hover {
     display: inline-block;
     white-space: nowrap;
 
-    font-size: clamp(19px, 2.5vw, 34px);
+    /* Increased to better match Hello, I'm */
+    font-size: clamp(26px, 2.9vw, 40px);
+    font-weight: 700;
     letter-spacing: -1.2px;
 
     background: linear-gradient(
@@ -249,17 +251,12 @@ nav a:hover {
 
 .hero-image img {
     display: block;
-
     width: 100%;
     height: 100%;
-
     border-radius: 50%;
     object-fit: cover;
     object-position: center;
-
     border: 4px solid #080d1b;
-
-    /* Zoom the photo while keeping it inside the circular frame */
     clip-path: circle(50%);
     transform: scale(1.12);
 }
@@ -666,30 +663,47 @@ footer {
     }
 
     .hero {
-        padding-left: 6%;
-        padding-right: 6%;
+        padding: 75px 4%;
     }
 
     .hero-layout {
-        gap: 30px;
+        flex-direction: row;
+        align-items: center;
+        gap: 25px;
+        text-align: left;
+    }
+
+    .hero-content {
+        flex: 1;
+        min-width: 0;
     }
 
     .hero-image {
-        flex: 0 0 260px;
-        width: 260px;
-        height: 260px;
+        flex: 0 0 240px;
+        width: 240px;
+        height: 240px;
+        margin: 0;
     }
 
     .hero h1 {
-        font-size: clamp(24px, 3.5vw, 38px);
+        font-size: 30px;
     }
 
     .hero h1 .hero-name {
-        font-size: clamp(18px, 2.4vw, 27px);
+        font-size: 28px;
+        white-space: normal;
+    }
+
+    .hero h2 {
+        font-size: 23px;
     }
 
     .hero p {
-        font-size: 15px;
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        justify-content: flex-start;
     }
 }
 
@@ -716,64 +730,68 @@ footer {
         font-size: 17px;
     }
 
-    /* Hero Layout */
-
     .hero {
-        min-height: auto;
-        padding: 75px 6% 55px;
+        min-height: 600px;
+        padding: 65px 5%;
     }
 
     .hero-layout {
-        flex-direction: column;
-        gap: 35px;
-        text-align: center;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+        text-align: left;
     }
 
     .hero-content {
-        width: 100%;
-        max-width: 600px;
+        flex: 1;
+        width: auto;
+        min-width: 0;
     }
 
     .hero-label {
-        font-size: 10px;
-        letter-spacing: 2px;
+        font-size: 9px;
+        letter-spacing: 1px;
+        padding: 7px 10px;
+        margin-bottom: 15px;
     }
 
     .hero h1 {
-        font-size: 26px;
-        letter-spacing: -0.5px;
+        font-size: 21px;
+        line-height: 1.4;
+        margin-bottom: 15px;
     }
 
     .hero h1 .hero-name {
-        font-size: clamp(18px, 4.5vw, 26px);
-        letter-spacing: -1px;
+        display: inline;
+        white-space: normal;
+        font-size: 20px;
+        letter-spacing: -0.5px;
     }
 
     .hero h2 {
-        font-size: 21px;
-        margin-left: auto;
-        margin-right: auto;
+        font-size: 17px;
+        line-height: 1.5;
+        margin-bottom: 12px;
     }
 
     .hero p {
-        font-size: 15px;
-        margin-left: auto;
-        margin-right: auto;
+        font-size: 12px;
+        line-height: 1.8;
+        margin-bottom: 20px;
     }
 
     .hero-buttons {
-        justify-content: center;
-        gap: 12px;
+        justify-content: flex-start;
+        gap: 8px;
     }
 
-    /* Circular Hero Image */
-
     .hero-image {
-        flex: none;
-        width: 240px;
-        height: 240px;
-        max-width: 240px;
-        margin: 0 auto;
+        flex: 0 0 155px;
+        width: 155px;
+        height: 155px;
+        max-width: 155px;
+        margin: 0;
     }
 
     .hero-image img {
@@ -783,8 +801,8 @@ footer {
     }
 
     .btn {
-        padding: 12px 17px;
-        font-size: 13px;
+        padding: 10px 12px;
+        font-size: 11px;
     }
 
     main section:not(#home) {
@@ -844,22 +862,36 @@ footer {
     }
 
     .hero h1 {
-        font-size: 22px;
+        font-size: 19px;
     }
 
     .hero h1 .hero-name {
-        font-size: clamp(17px, 4.2vw, 23px);
-        letter-spacing: -1.1px;
+        font-size: 18px;
+        letter-spacing: -0.6px;
     }
 
     .hero-label {
-        letter-spacing: 1.5px;
+        letter-spacing: 0.5px;
     }
 
     .hero-image {
-        width: 220px;
-        height: 220px;
-        max-width: 220px;
+        flex: 0 0 125px;
+        width: 125px;
+        height: 125px;
+        max-width: 125px;
+    }
+
+    .hero h2 {
+        font-size: 15px;
+    }
+
+    .hero p {
+        font-size: 11px;
+    }
+
+    .btn {
+        padding: 9px 10px;
+        font-size: 10px;
     }
 }
 
@@ -873,190 +905,4 @@ footer {
     .hero-image::before {
         animation: none;
     }
-}
-
-
-
-/* =========================================
-   14. Responsive Hero - Desktop Style
-========================================= */
-
-/* Tablet */
-
-@media (max-width: 900px) {
-
-    .hero {
-        padding: 75px 4%;
-    }
-
-    .hero-layout {
-        flex-direction: row;
-        align-items: center;
-        gap: 25px;
-        text-align: left;
-    }
-
-    .hero-content {
-        flex: 1;
-        min-width: 0;
-    }
-
-    .hero-image {
-        flex: 0 0 240px;
-        width: 240px;
-        height: 240px;
-        margin: 0;
-    }
-
-    .hero h1 {
-        font-size: 30px;
-    }
-
-    .hero h1 .hero-name {
-        font-size: 25px;
-        white-space: normal;
-    }
-
-    .hero h2 {
-        font-size: 23px;
-    }
-
-    .hero p {
-        font-size: 14px;
-    }
-
-    .hero-buttons {
-        justify-content: flex-start;
-    }
-}
-
-/* Mobile */
-
-@media (max-width: 700px) {
-
-    .hero {
-        min-height: 600px;
-        padding: 65px 5%;
-    }
-
-    .hero-layout {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        gap: 15px;
-        text-align: left;
-    }
-
-    .hero-content {
-        flex: 1;
-        width: auto;
-        min-width: 0;
-    }
-
-    .hero-image {
-        flex: 0 0 155px;
-        width: 155px;
-        height: 155px;
-        max-width: 155px;
-        margin: 0;
-    }
-
-    .hero-label {
-        font-size: 9px;
-        letter-spacing: 1px;
-        padding: 7px 10px;
-        margin-bottom: 15px;
-    }
-
-    .hero h1 {
-        font-size: 21px;
-        line-height: 1.4;
-        margin-bottom: 15px;
-    }
-
-    .hero h1 .hero-name {
-        display: inline;
-        white-space: normal;
-        font-size: 20px;
-        letter-spacing: -0.5px;
-    }
-
-    .hero h2 {
-        font-size: 17px;
-        line-height: 1.5;
-        margin-bottom: 12px;
-    }
-
-    .hero p {
-        font-size: 12px;
-        line-height: 1.8;
-        margin-bottom: 20px;
-    }
-
-    .hero-buttons {
-        justify-content: flex-start;
-        gap: 8px;
-    }
-
-    .btn {
-        padding: 10px 12px;
-        font-size: 11px;
-    }
-}
-
-/* Small Mobile */
-
-@media (max-width: 450px) {
-
-    .hero {
-        padding: 55px 4%;
-    }
-
-    .hero-layout {
-        gap: 10px;
-    }
-
-    .hero-image {
-        flex: 0 0 125px;
-        width: 125px;
-        height: 125px;
-        max-width: 125px;
-    }
-
-    .hero h1 {
-        font-size: 19px;
-    }
-
-    .hero h1 .hero-name {
-        font-size: 17px;
-    }
-
-    .hero h2 {
-        font-size: 15px;
-    }
-
-    .hero p {
-        font-size: 11px;
-    }
-
-    .hero-label {
-        font-size: 8px;
-        letter-spacing: 0.5px;
-    }
-
-    .btn {
-        padding: 9px 10px;
-        font-size: 10px;
-    }
-}
-
-.hero h1 {
-    font-size: 32px;
-}
-
-.hero h1 .hero-name {
-    font-size: 32px;
-    font-weight: 700;
-    display: inline;
-    white-space: nowrap;
 }
