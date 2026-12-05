@@ -1,30 +1,70 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Personal portfolio of Barzin Bagherzadeh Afshar, a Computer Engineering undergraduate interested in Machine Learning, Deep Learning, AI for Healthcare, and AI in Industry.">
+    <title>Barzin Bagherzadeh Afshar | ML &amp; AI Portfolio</title>
+
+    <meta name="description" content="Portfolio of Barzin Bagherzadeh Afshar, a Computer Engineering student building machine learning projects for healthcare and industry.">
+    <meta name="author" content="Barzin Bagherzadeh Afshar">
+    <meta name="theme-color" content="#080d1b">
+    <link rel="canonical" href="https://barzin-bagherzadeh.github.io/">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <!-- Open Graph / link previews (LinkedIn, Telegram, WhatsApp...) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Barzin Bagherzadeh Afshar | ML &amp; AI Portfolio">
+    <meta property="og:description" content="Computer Engineering student building machine learning projects for healthcare and industry.">
+    <meta property="og:url" content="https://barzin-bagherzadeh.github.io/">
+    <meta property="og:image" content="https://barzin-bagherzadeh.github.io/hero-portrait.png">
+    <meta property="og:image:alt" content="Portrait of Barzin Bagherzadeh Afshar">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Barzin Bagherzadeh Afshar | ML &amp; AI Portfolio">
+    <meta name="twitter:description" content="Computer Engineering student building machine learning projects for healthcare and industry.">
+    <meta name="twitter:image" content="https://barzin-bagherzadeh.github.io/hero-portrait.png">
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Barzin Bagherzadeh Afshar",
+        "url": "https://barzin-bagherzadeh.github.io/",
+        "image": "https://barzin-bagherzadeh.github.io/hero-portrait.png",
+        "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Kurdistan"
+        },
+        "sameAs": [
+            "https://github.com/Barzin-Bagherzadeh",
+            "https://linkedin.com/in/barzin-bagherzadeh-afshar"
+        ]
+    }
+    </script>
 
     <link rel="stylesheet" href="style.css">
-
-    <title>Barzin Bagherzadeh Afshar | Portfolio</title>
 </head>
 <body>
 
+    <a class="skip-link" href="#main">Skip to content</a>
+
     <!-- Navigation Bar -->
     <header>
-        <nav>
+        <nav aria-label="Main navigation">
             <a href="#home">Barzin Bagherzadeh Afshar</a>
             <a href="#about">About</a>
+            <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
-            <a href="#research">Research</a>
+            <a href="#interests">Interests</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <main>
+    <main id="main">
 
         <!-- Hero Section -->
         <section id="home" class="hero">
@@ -43,29 +83,32 @@
                     </h1>
 
                     <h2>
-                        Exploring Machine Learning, Deep Learning & Artificial Intelligence
+                        Machine Learning &amp; AI for Healthcare and Industry
                     </h2>
 
                     <p>
-                        I am a Computer Engineering undergraduate
-                        interested in Machine Learning, Deep Learning,
-                        and the applications of Artificial Intelligence
-                        in healthcare and industry.
-                        I enjoy building practical projects and
-                        exploring intelligent solutions to real-world problems.
+                        I build machine learning projects in Python,
+                        from medical data analysis to time-series forecasting.
                     </p>
 
                     <div class="hero-buttons">
 
                         <a href="#projects" class="btn btn-primary">
-                            Explore My Projects →
+                            Explore My Projects <span aria-hidden="true">→</span>
+                        </a>
+
+                        <!-- TODO: put your CV file in the repo root with exactly this name -->
+                        <a href="Barzin-Bagherzadeh-Afshar-CV.pdf"
+                           download
+                           class="btn btn-outline">
+                            Download CV <span aria-hidden="true">↓</span>
                         </a>
 
                         <a href="https://github.com/Barzin-Bagherzadeh"
                            target="_blank"
                            rel="noopener noreferrer"
                            class="btn btn-outline">
-                            GitHub ↗
+                            GitHub <span aria-hidden="true">↗</span>
                         </a>
 
                     </div>
@@ -75,7 +118,10 @@
                 <div class="hero-image">
 
                     <img src="hero-portrait.png"
-                         alt="Portrait of Barzin Bagherzadeh Afshar">
+                         alt="Portrait of Barzin Bagherzadeh Afshar"
+                         width="300"
+                         height="300"
+                         decoding="async">
 
                 </div>
 
@@ -89,23 +135,21 @@
             <h2>About Me</h2>
 
             <p>
-                I am a Computer Engineering undergraduate at the University of Kurdistan,
-                interested in Artificial Intelligence and its applications
-                across different fields.
+                I am a Computer Engineering undergraduate at the University of Kurdistan.
+                My focus is applying machine learning to real data,
+                especially in healthcare and industry.
             </p>
 
+            <!-- TODO: replace with 1-2 sentences in your own words
+                 (what got you into AI? what question are you trying to answer?) -->
             <p>
-                My main interests include Machine Learning, Deep Learning,
-                AI for Healthcare, and the application of AI in industry.
-                I enjoy learning new concepts, developing practical projects,
-                and exploring how intelligent systems can address
-                real-world challenges.
+                <span class="todo">[Add 1–2 personal sentences: what got you into AI, and what you want to work on next.]</span>
             </p>
 
             <div class="about-details">
 
                 <div>
-                    <strong>Education</strong>
+                    <strong>Degree</strong>
                     <span>B.Sc. in Computer Engineering</span>
                 </div>
 
@@ -115,8 +159,48 @@
                 </div>
 
                 <div>
-                    <strong>Interests</strong>
-                    <span>Machine Learning · Deep Learning · AI Applications</span>
+                    <strong>Status</strong>
+                    <span class="todo">[e.g. 3rd year · expected graduation 2027]</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+
+            <h2>Skills</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-group">
+                    <h3>Languages &amp; Libraries</h3>
+                    <ul class="skill-list">
+                        <li>Python</li>
+                        <li>Scikit-learn</li>
+                        <li class="todo">[add: NumPy, Pandas, Matplotlib, PyTorch...]</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Methods</h3>
+                    <ul class="skill-list">
+                        <li>Feature Selection</li>
+                        <li>Time-Series Forecasting</li>
+                        <li>Linear Regression</li>
+                        <li>Gradient Descent</li>
+                        <li>Data Analysis</li>
+                        <li>Model Evaluation</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Tools</h3>
+                    <ul class="skill-list">
+                        <li>GitHub</li>
+                        <li class="todo">[add: Git, Jupyter, Linux...]</li>
+                    </ul>
                 </div>
 
             </div>
@@ -126,37 +210,55 @@
         <!-- Projects Section -->
         <section id="projects">
 
-            <h2>Selected Projects</h2>
+            <h2>Projects</h2>
 
             <p class="projects-intro">
-                A selection of my projects in machine learning,
-                data analysis, and applied research.
+                Machine learning projects in healthcare data,
+                time-series forecasting, and regression.
             </p>
 
             <div class="projects-grid">
 
-                <!-- Parkinson's Research Project -->
+                <!-- Parkinson's Project -->
                 <article class="project-card">
 
-                    <span class="project-category">RESEARCH PROJECT</span>
+                    <span class="project-category">AI FOR HEALTHCARE</span>
 
                     <h3>Parkinson's Disease Detection</h3>
 
-                    <p>
-                        Investigating the effect of acoustic feature selection
-                        on machine learning-based Parkinson's disease detection.
-                    </p>
+                    <dl class="project-facts">
+                        <div>
+                            <dt>Goal</dt>
+                            <dd>
+                                Measure how acoustic feature selection affects the
+                                performance of machine learning models that detect
+                                Parkinson's disease.
+                            </dd>
+                        </div>
+                        <div>
+                            <dt>Methods</dt>
+                            <dd>
+                                Feature-selection techniques applied to acoustic
+                                features, compared using Scikit-learn models.
+                            </dd>
+                        </div>
+                        <div>
+                            <dt>Result</dt>
+                            <dd class="todo">[e.g. accuracy with vs. without feature selection]</dd>
+                        </div>
+                    </dl>
 
                     <div class="project-tags">
                         <span>Python</span>
                         <span>Scikit-learn</span>
-                        <span>Machine Learning</span>
+                        <span>Feature Selection</span>
                     </div>
 
                     <a href="https://github.com/Barzin-Bagherzadeh/parkinsons-acoustic-feature-selection"
                        target="_blank"
-                       rel="noopener noreferrer">
-                        View Project ↗
+                       rel="noopener noreferrer"
+                       aria-label="View the Parkinson's Disease Detection project on GitHub (opens in a new tab)">
+                        View on GitHub <span aria-hidden="true">↗</span>
                     </a>
 
                 </article>
@@ -164,15 +266,30 @@
                 <!-- Cloud Workload Forecasting -->
                 <article class="project-card">
 
-                    <span class="project-category">MACHINE LEARNING</span>
+                    <span class="project-category">TIME-SERIES FORECASTING</span>
 
                     <h3>Cloud Workload Forecasting</h3>
 
-                    <p>
-                        Analyzing cloud workload data and developing
-                        forecasting models for CPU utilization and
-                        active virtual machine counts.
-                    </p>
+                    <dl class="project-facts">
+                        <div>
+                            <dt>Goal</dt>
+                            <dd>
+                                Forecast CPU utilization and the number of active
+                                virtual machines from cloud workload data.
+                            </dd>
+                        </div>
+                        <div>
+                            <dt>Methods</dt>
+                            <dd>
+                                Exploratory data analysis followed by forecasting
+                                models in Python.
+                            </dd>
+                        </div>
+                        <div>
+                            <dt>Result</dt>
+                            <dd class="todo">[e.g. best model and its RMSE / MAE]</dd>
+                        </div>
+                    </dl>
 
                     <div class="project-tags">
                         <span>Python</span>
@@ -182,8 +299,9 @@
 
                     <a href="https://github.com/Barzin-Bagherzadeh/cloud-workload-forecasting"
                        target="_blank"
-                       rel="noopener noreferrer">
-                        View Project ↗
+                       rel="noopener noreferrer"
+                       aria-label="View the Cloud Workload Forecasting project on GitHub (opens in a new tab)">
+                        View on GitHub <span aria-hidden="true">↗</span>
                     </a>
 
                 </article>
@@ -191,15 +309,29 @@
                 <!-- Car Price Prediction -->
                 <article class="project-card">
 
-                    <span class="project-category">MACHINE LEARNING</span>
+                    <span class="project-category">REGRESSION</span>
 
                     <h3>Car Price Prediction</h3>
 
-                    <p>
-                        Implementing linear regression with gradient descent
-                        to explore the relationship between vehicle mileage
-                        and selling prices.
-                    </p>
+                    <dl class="project-facts">
+                        <div>
+                            <dt>Goal</dt>
+                            <dd>
+                                Model the relationship between a vehicle's mileage
+                                and its selling price.
+                            </dd>
+                        </div>
+                        <div>
+                            <dt>Methods</dt>
+                            <dd>
+                                Linear regression trained with gradient descent.
+                            </dd>
+                        </div>
+                        <div>
+                            <dt>Result</dt>
+                            <dd class="todo">[e.g. final cost, learned slope / intercept, or R²]</dd>
+                        </div>
+                    </dl>
 
                     <div class="project-tags">
                         <span>Python</span>
@@ -209,8 +341,9 @@
 
                     <a href="https://github.com/Barzin-Bagherzadeh/car-price-prediction-gradient-descent"
                        target="_blank"
-                       rel="noopener noreferrer">
-                        View Project ↗
+                       rel="noopener noreferrer"
+                       aria-label="View the Car Price Prediction project on GitHub (opens in a new tab)">
+                        View on GitHub <span aria-hidden="true">↗</span>
                     </a>
 
                 </article>
@@ -220,14 +353,12 @@
         </section>
 
         <!-- Research Interests Section -->
-        <section id="research">
+        <section id="interests">
 
             <h2>Research Interests</h2>
 
             <p class="research-intro">
-                I am interested in exploring artificial intelligence
-                methods and their applications in healthcare,
-                industry, and other real-world domains.
+                The areas I want to study in more depth.
             </p>
 
             <div class="research-grid">
@@ -248,8 +379,8 @@
                     <h3>Deep Learning</h3>
 
                     <p>
-                        Neural Networks · Network Structure ·
-                        Learning Patterns from Data
+                        Neural Networks · Model Architectures ·
+                        Representation Learning
                     </p>
 
                 </article>
@@ -293,22 +424,31 @@
             <div class="hero-buttons">
 
                 <a href="mailto:codegeneration84@gmail.com"
-                   class="btn btn-outline">
-                    Email ↗
+                   class="btn btn-outline"
+                   aria-label="Send an email">
+                    Email <span aria-hidden="true">↗</span>
                 </a>
 
                 <a href="https://github.com/Barzin-Bagherzadeh"
                    target="_blank"
                    rel="noopener noreferrer"
-                   class="btn btn-outline">
-                    GitHub ↗
+                   class="btn btn-outline"
+                   aria-label="GitHub profile (opens in a new tab)">
+                    GitHub <span aria-hidden="true">↗</span>
                 </a>
 
                 <a href="https://linkedin.com/in/barzin-bagherzadeh-afshar"
                    target="_blank"
                    rel="noopener noreferrer"
+                   class="btn btn-outline"
+                   aria-label="LinkedIn profile (opens in a new tab)">
+                    LinkedIn <span aria-hidden="true">↗</span>
+                </a>
+
+                <a href="Barzin-Bagherzadeh-Afshar-CV.pdf"
+                   download
                    class="btn btn-outline">
-                    LinkedIn ↗
+                    Download CV <span aria-hidden="true">↓</span>
                 </a>
 
             </div>
